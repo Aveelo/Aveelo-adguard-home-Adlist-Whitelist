@@ -3,5 +3,5 @@
 ! Sources: https://raw.githubusercontent.com/Aveelo/Aveelo-adguard-home-Adlist-Whitelist/master/BlacklistAdGuardHome
 !
 ||use-application-dns.net^$dnsrewrite=NXDOMAIN;;
-||nikkelauncher.com
-||cache.nikkelauncher.com
+||nikkelauncher.com^
+||cache.nikkelauncher.com^
